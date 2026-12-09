@@ -262,7 +262,7 @@ A full-day coach tour keeps a Meteora day trip from Athens simple, because one b
 
 ### Why choose a night in Kalambaka?
 
-Two-day tours stay one night in a hotel at Kalambaka and give two guided visits. Kalambaka and Kastraki both have hotels and guesthouses. Two-day tours that combine Delphi and Meteora exist, and other trips add a stop at Thermopylae.
+Two-day tours stay one night in a hotel at Kalambaka and give two guided visits. Kalambaka and Kastraki both have hotels and guesthouses. Two-day tours that combine Delphi and Meteora exist, and other trips add a stop at Thermopylae. The [Delphi and Meteora 2 day tour](/delphi-and-meteora-2-day-tour/) page explains the route, the hotel night and what each day shows.
 
 ### Which add-on stops can you pick?
 
@@ -270,3 +270,5 @@ Two-day tours stay one night in a hotel at Kalambaka and give two guided visits.
 - Stay for the sunset over the rock pillars.
 - Add Delphi on a two-day tour.
 - Stop at the historic pass of Thermopylae.
+
+Visitors who spend days in Athens first can read about [Acropolis tickets](/acropolis-tickets/) and compare an [Acropolis guided tour](/acropolis-guided-tour/) before they travel north.

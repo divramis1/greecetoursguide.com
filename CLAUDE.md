@@ -16,5 +16,10 @@
 - GYG widgets: one per 400 words (`src/plugins/rehype-gyg.mjs`), first = 4-gig grid after paragraph 1, 4 distinct on-topic ids per grid, no id twice on a page, probe every id first.
 - Keyword density 1% to 4% (`tools/check-density.mjs`), homepage link under paragraph 2 with anchor `Greece Tours` / `Tours in Greece` (`tools/check-home-link.mjs`), 10 internal page links + 3 inbound (`tools/check-internal-links.mjs`, registry `tools/il-registry.json`), breadcrumbs on every page (`tools/check-breadcrumbs.mjs`).
 
+## HARD: NEVER STALL (user 2026-12-09, "7 minutes passed why you are stalling? ... never stall again rule it")
+- Never end a turn on a `RUNNING` line while a background job (SERP batch, probe, writers, deploy) is pending. Keep the turn alive: wait in the FOREGROUND (Bash `until` loop on the output file with a max-iteration cap that also matches failure lines, or the command itself with a 600 s timeout), print an `hh:mm:ss` status tick, and deliver the result in the same turn.
+- "next N" = pull the N next list gigs' SERPs with `tools/serp/serp-batch.ps1` (one call, `-Command "& .\tools\serp\serp-batch.ps1 -Kw 'a','b','c'"`), print `serp/_reply.md` verbatim, ask `Length for each?`, then STOP. The build starts only on the user's length.
+- A pull that hangs past 5 min or returns empty rows = a route problem: re-run alone or measure rows directly (`tools/serp/koray-comp.ps1 -Tag <tag>`), never ask the user.
+
 ## AGENTS
 - Only writer agents use subagent_type "writer" (Sonnet, medium effort). Research, SERP, lookup, media, check and publish agents pass NO model (Haiku). Never opus. Claude only, no Manus, no outside writer API.

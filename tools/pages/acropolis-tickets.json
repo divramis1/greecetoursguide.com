@@ -1,0 +1,87 @@
+{
+  "keyword": "acropolis tickets",
+  "destination": "athens",
+  "pool": {
+    "queries": [
+      "acropolis tickets",
+      "acropolis ticket",
+      "acropolis skip the line",
+      "acropolis entrance ticket",
+      "acropolis entry ticket audio guide",
+      "acropolis museum ticket",
+      "athens combined ticket",
+      "ancient agora ticket",
+      "acropolis tour",
+      "acropolis and parthenon",
+      "athens sightseeing pass",
+      "parthenon tour",
+      "acropolis small group",
+      "acropolis ticket optional guide"
+    ],
+    "tiers": [
+      "acropolis.*(ticket|entry|entrance|skip)|(ticket|entry|entrance|skip).*acropolis",
+      "acropolis|parthenon",
+      "(ancient agora|olympian zeus|athens.*(ticket|museum|pass)|museum.*athens)"
+    ],
+    "not": "(spanish|chinese|italian|french|german|portuguese|russian|korean|japanese|polish|dutch|hindi|arabic|delphi|meteora|nafplio|sounion|mycenae|corinth|cruise|transfer|\\b[2-9][ -]?days?\\b)"
+  },
+  "title": "Acropolis Tickets",
+  "seoTitle": "Acropolis Tickets: Types, Skip-the-Line and Where to Buy",
+  "description": "Acropolis tickets explained: single and combined tickets, skip-the-line entry, guide add-ons, gate rules and live GetYourGuide dates.",
+  "map": {
+    "q": "Acropolis of Athens, Greece",
+    "z": 15,
+    "label": "the Acropolis of Athens"
+  },
+  "table": [
+    [
+      "Ticket",
+      "What it covers",
+      "Who it suits"
+    ],
+    [
+      "Single-site ticket",
+      "Entry to the Acropolis and its slope sites",
+      "Visitors with one day in Athens"
+    ],
+    [
+      "Combined ticket",
+      "The Acropolis plus other ancient sites of Athens",
+      "Visitors who tour several ancient sites"
+    ],
+    [
+      "Skip-the-line ticket",
+      "An entry ticket booked ahead online",
+      "Visitors in the busy months"
+    ],
+    [
+      "Ticket with audio guide",
+      "Entry plus a recorded commentary",
+      "Independent visitors who set their own pace"
+    ],
+    [
+      "Ticket with live guide",
+      "Entry plus a licensed guide",
+      "First-time visitors and families"
+    ],
+    [
+      "Reduced or free entry",
+      "Categories set by the Greek ministry",
+      "Eligible students, children and seniors"
+    ]
+  ],
+  "video": {
+    "id": "i5V1T0B-8J4",
+    "title": "How to visit the Acropolis of Athens, all Acropolis tickets explained"
+  },
+  "hero": {
+    "src": "/images/acropolis-tickets-hero.jpg",
+    "alt": "The Parthenon on the Acropolis of Athens under a clear blue sky, a key stop on any acropolis tickets visit"
+  },
+  "inline": {
+    "src": "/images/acropolis-tickets-inline.jpg",
+    "alt": "The Erechtheion on the Acropolis with its Caryatid porch, the sculpted maidens seen on a visit made with acropolis tickets",
+    "section": 6
+  },
+  "homeLink": "Travellers with more time in Greece can look through all [Greece Tours](/) beyond Athens."
+}

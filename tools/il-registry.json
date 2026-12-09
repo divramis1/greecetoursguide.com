@@ -12,5 +12,44 @@
    "meteora day trip(?: from athens)?",
    "day trip to meteora"
   ]
+ },
+ "acropolis-tickets": {
+  "theme": "CITY",
+  "topics": [
+   "acropolis",
+   "tickets",
+   "athens"
+  ],
+  "hubs": [],
+  "pats": [
+   "acropolis tickets?",
+   "tickets? (?:for|to) the acropolis"
+  ]
+ },
+ "acropolis-guided-tour": {
+  "theme": "CITY",
+  "topics": [
+   "acropolis",
+   "guided tour",
+   "athens"
+  ],
+  "hubs": [],
+  "pats": [
+   "acropolis guided tours?",
+   "guided tours? of the acropolis"
+  ]
+ },
+ "delphi-and-meteora-2-day-tour": {
+  "theme": "LAND",
+  "topics": [
+   "delphi",
+   "meteora",
+   "two day tour"
+  ],
+  "hubs": [],
+  "pats": [
+   "delphi and meteora (?:2|two)[ -]day tour",
+   "(?:2|two)[ -]day (?:delphi and meteora|tour)"
+  ]
  }
 }

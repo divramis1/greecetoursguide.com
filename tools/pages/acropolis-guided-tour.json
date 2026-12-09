@@ -1,0 +1,92 @@
+{
+  "keyword": "acropolis guided tour",
+  "destination": "athens",
+  "pool": {
+    "queries": [
+      "acropolis guided tour",
+      "acropolis tour",
+      "acropolis small group tour",
+      "acropolis private tour",
+      "acropolis and parthenon tour",
+      "acropolis museum tour",
+      "acropolis and acropolis museum guided tour",
+      "acropolis ancient agora tour",
+      "athens walking tour acropolis",
+      "athens city tour acropolis",
+      "acropolis skip the line tour",
+      "acropolis sunset tour",
+      "athens plaka tour",
+      "acropolis audio guide"
+    ],
+    "tiers": [
+      "acropolis.*(guid|tour|walk)|(guid|tour|walk).*acropolis",
+      "acropolis|parthenon",
+      "athens.*(walking|city|plaka|ancient agora).*(tour|walk)"
+    ],
+    "not": "(spanish|chinese|italian|french|german|portuguese|russian|korean|japanese|polish|dutch|hindi|arabic|delphi|meteora|nafplio|sounion|mycenae|corinth|cruise|transfer|\\b[2-9][ -]?days?\\b)"
+  },
+  "title": "Acropolis Guided Tour",
+  "seoTitle": "Acropolis Guided Tour: Formats, Monuments and How to Book",
+  "description": "Plan an Acropolis guided tour: group, small-group and private formats, the monuments a guide explains, tickets, dress, timing and live GetYourGuide dates.",
+  "map": {
+    "q": "Acropolis of Athens, Greece",
+    "z": 15,
+    "label": "the Acropolis of Athens"
+  },
+  "table": [
+    [
+      "Format",
+      "What you get",
+      "Who it suits"
+    ],
+    [
+      "Large group tour",
+      "A live guide and a bigger group",
+      "Visitors who want a simple plan"
+    ],
+    [
+      "Small group tour",
+      "A live guide and a capped group",
+      "Visitors who like to ask questions"
+    ],
+    [
+      "Private tour",
+      "A guide for your own party",
+      "Families and friends who set the pace"
+    ],
+    [
+      "Tour with the Acropolis Museum",
+      "The rock plus the museum galleries",
+      "Visitors who want the finds as well as the monuments"
+    ],
+    [
+      "Tour with the Ancient Agora or Plaka",
+      "The rock plus nearby sights",
+      "Visitors with a half day or more"
+    ],
+    [
+      "Sunset or evening tour",
+      "A visit timed for the late light",
+      "Photographers and couples"
+    ],
+    [
+      "Audio-guided visit",
+      "A recorded commentary at your own pace",
+      "Independent visitors"
+    ]
+  ],
+  "video": {
+    "id": "VEwmsdTvFUI",
+    "title": "Acropolis and Parthenon complete travel guide, how to visit the Acropolis of Athens"
+  },
+  "hero": {
+    "src": "/images/acropolis-guided-tour-hero.jpg",
+    "alt": "The Temple of Athena Nike, a small white marble temple on the Acropolis of Athens, shown whole on a clear day during an acropolis guided tour"
+  },
+  "inline": {
+    "src": "/images/acropolis-guided-tour-inline.jpg",
+    "alt": "The Acropolis rock of Athens seen from Philopappos Hill, with the Parthenon on top and the Odeon of Herodes Atticus below, the skyline view linked with an acropolis guided tour",
+    "section": 8
+  },
+  "homeLink": "Visitors who plan to see more of the country can browse all [Greece Tours](/) after Athens."
+}

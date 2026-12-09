@@ -69,6 +69,21 @@
       "slug": "meteora-day-trip-from-athens",
       "title": "Meteora Day Trip from Athens",
       "destination": "meteora"
+    },
+    {
+      "slug": "acropolis-tickets",
+      "title": "Acropolis Tickets",
+      "destination": "athens"
+    },
+    {
+      "slug": "acropolis-guided-tour",
+      "title": "Acropolis Guided Tour",
+      "destination": "athens"
+    },
+    {
+      "slug": "delphi-and-meteora-2-day-tour",
+      "title": "Delphi and Meteora 2 Day Tour",
+      "destination": "meteora"
     }
   ]
 }

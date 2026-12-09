@@ -1,0 +1,82 @@
+{
+  "keyword": "delphi and meteora 2 day tour",
+  "destination": "meteora",
+  "pool": {
+    "queries": [
+      "delphi and meteora 2 day tour",
+      "delphi meteora 2 days",
+      "2 day tour from athens meteora delphi",
+      "meteora 2 day tour",
+      "meteora overnight tour",
+      "meteora tour from athens",
+      "meteora day trip from athens",
+      "delphi day trip from athens",
+      "delphi tour",
+      "delphi and arachova",
+      "thermopylae tour",
+      "meteora monasteries tour",
+      "meteora sunset tour",
+      "meteora and delphi private tour"
+    ],
+    "tiers": [
+      "delphi.*meteora|meteora.*delphi",
+      "meteora",
+      "delphi|arachova|thermopylae"
+    ],
+    "not": "(\\b[3-9][ -]?days?\\b|spanish|chinese|italian|french|german|portuguese|russian|korean|japanese|polish|dutch|hindi|arabic)"
+  },
+  "title": "Delphi and Meteora 2 Day Tour",
+  "seoTitle": "Delphi and Meteora 2 Day Tour: Route, Stops and How to Book",
+  "description": "Plan a Delphi and Meteora 2 day tour from Athens: the route, the overnight stop, what each day shows, dress, the best season and live GetYourGuide dates.",
+  "map": {
+    "q": "Delphi, Greece",
+    "z": 12,
+    "label": "Delphi on the Delphi and Meteora route"
+  },
+  "table": [
+    [
+      "Option",
+      "What it covers",
+      "Who it suits"
+    ],
+    [
+      "Coach group tour",
+      "A bus from Athens, a guide and a night at Kalambaka",
+      "Visitors who want the simplest plan"
+    ],
+    [
+      "Small group tour",
+      "A minibus with fewer guests",
+      "Visitors who prefer a quieter pace"
+    ],
+    [
+      "Private tour",
+      "A car or van with a driver-guide",
+      "Families and friends who set the pace"
+    ],
+    [
+      "Tour with a Thermopylae stop",
+      "The route adds the monument of Leonidas",
+      "Visitors who like ancient history"
+    ],
+    [
+      "Tour with hotel and breakfast",
+      "A hotel night at Kalambaka with breakfast",
+      "Visitors who want one booking for the whole trip"
+    ]
+  ],
+  "video": {
+    "id": "F-S6JVJlPqg",
+    "title": "Two-day trip to Delphi and Meteora from Athens"
+  },
+  "hero": {
+    "src": "/images/delphi-and-meteora-2-day-tour-hero.jpg",
+    "alt": "The Temple of Apollo columns and Sacred Way ruins at Delphi with the mountain valley below, shown on a delphi and meteora 2 day tour"
+  },
+  "inline": {
+    "src": "/images/delphi-and-meteora-2-day-tour-inline.jpg",
+    "alt": "A cliff-top monastery with terracotta roofs on a rock pillar above the Meteora valley, a stop on the delphi and meteora 2 day tour",
+    "section": 6
+  },
+  "homeLink": "Travellers who want more Greek routes can see every one of our [Greece Tours](/) in one place."
+}

@@ -23,5 +23,6 @@ for (const o of others) {
   const hit = as.filter((x) => set.has(x));
   const same = sentences(b).filter((x) => asent.has(x));
   console.log(`${o.split(/[\\/]/).pop()}: ${((100 * hit.length) / as.length).toFixed(2)}% shared 5-word runs, ${new Set(same).size} identical sentences, their words ${words(b).length}`);
+  if (new Set(same).size) console.log('  SAME: ' + [...new Set(same)].join(' || '));
   if (hit.length) console.log('  e.g. ' + [...new Set(hit)].slice(0, 4).join(' | '));
 }
