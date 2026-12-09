@@ -1,3 +1,16 @@
 {
- "_note": "Internal-link registry. A new page = add one entry here (region, topics, hubs, pats), then run the interlink plan. hubs = area pages the tour belongs to."
+ "_note": "Internal-link registry. A new page = add one entry here (region, topics, hubs, pats), then run the interlink plan. hubs = area pages the tour belongs to.",
+ "meteora-day-trip-from-athens": {
+  "theme": "LAND",
+  "topics": [
+   "meteora",
+   "monasteries",
+   "day trip from athens"
+  ],
+  "hubs": [],
+  "pats": [
+   "meteora day trip(?: from athens)?",
+   "day trip to meteora"
+  ]
+ }
 }

@@ -8,10 +8,13 @@ import { fileURLToPath } from 'node:url';
 import { slugs, isDraft } from './density-lib.mjs';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
-const MIN_OUT = 10;
-const MIN_IN = 3;
+let MIN_OUT = 10; // full strength; scaled down while the site has fewer pages than that
+let MIN_IN = 3;
 const REG = JSON.parse(fs.readFileSync('tools/il-registry.json', 'utf8'));
 const pages = slugs().filter((s) => s !== 'index' && !isDraft(s));
+// a young site cannot link 10 other pages before they exist: the demand is min(10, other pages) and min(3, other pages)
+MIN_OUT = Math.min(MIN_OUT, Math.max(0, pages.length - 1));
+MIN_IN = Math.min(MIN_IN, Math.max(0, pages.length - 1));
 const bad = [];
 const inbound = Object.fromEntries(pages.map((s) => [s, 0]));
 const out = {};

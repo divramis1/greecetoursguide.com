@@ -1,0 +1,63 @@
+{
+  "keyword": "meteora day trip from athens",
+  "destination": "meteora",
+  "pool": {
+    "queries": [
+      "meteora day trip from athens",
+      "athens to meteora",
+      "meteora tour from athens",
+      "meteora day trip",
+      "meteora monasteries",
+      "meteora monasteries tour",
+      "meteora sunset tour",
+      "meteora train from athens",
+      "meteora private tour from athens",
+      "meteora small group tour",
+      "meteora tour with lunch",
+      "meteora hermit caves",
+      "meteora tours",
+      "meteora",
+      "kalambaka tour",
+      "delphi and meteora",
+      "meteora 2 day tour",
+      "athens to delphi day trip",
+      "thermopylae tour",
+      "delphi day trip from athens"
+    ],
+    "tiers": [
+      "meteora.*athens|athens.*meteora",
+      "meteora|kalambaka|kalabaka|kastraki",
+      "delphi.*(meteora)|(meteora).*delphi",
+      "(delphi|arachova|thermopylae).*(day|tour|trip)|(day|tour|trip).*(delphi|thermopylae)"
+    ],
+    "not": "(\\b[234][ -]?days?\\b|multi-?day|overnight|hotel stay|spanish|chinese|italian|french|german|portuguese|russian|korean|japanese|polish|dutch|hindi|arabic)"
+  },
+  "title": "Meteora Day Trip from Athens",
+  "seoTitle": "Meteora Day Trip from Athens: Routes, Options and Booking",
+  "description": "Plan a Meteora day trip from Athens: the road and train routes, the monasteries you visit, dress rules, the best season and live GetYourGuide dates.",
+  "map": {
+    "q": "Meteora, Greece",
+    "z": 12,
+    "label": "the Meteora monasteries"
+  },
+  "table": [
+    ["Option", "What it covers", "Who it suits"],
+    ["Coach group tour", "A bus from Athens with a guide and set stops", "Visitors who want the simplest plan"],
+    ["Small group tour", "A minibus or van with fewer guests", "Visitors who prefer a quieter pace"],
+    ["Private tour", "A car or van and a driver-guide for one booking", "Families and friends who set the pace"],
+    ["Train day trip", "A train to Kalambaka and a local tour from the station", "Visitors who like rail travel"],
+    ["Sunset tour", "A visit timed for the evening light", "Photographers and couples"],
+    ["Two-day tour with Delphi", "A night in Kalambaka and a second sight", "Visitors with two free days"]
+  ],
+  "video": { "id": "2I2ixvvzoBo", "title": "Meteora day trip from Athens, full guide video" },
+  "hero": {
+    "src": "/images/meteora-day-trip-from-athens-hero.jpg",
+    "alt": "A red-roofed monastery on a sheer sandstone pillar in clear daylight, the view that defines a meteora day trip from athens"
+  },
+  "inline": {
+    "src": "/images/meteora-day-trip-from-athens-inline.jpg",
+    "alt": "Golden sunlight over Meteora's rock pillars and a monastery in the valley below, a view from a meteora day trip from athens",
+    "section": 6
+  },
+  "homeLink": "Visitors with more days in Greece can browse our [Greece Tours](/) for island, city and mainland outings."
+}

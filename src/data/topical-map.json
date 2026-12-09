@@ -7,20 +7,68 @@
     "title": "Greece Tours"
   },
   "destinations": [
-    { "slug": "athens", "name": "Athens" },
-    { "slug": "santorini", "name": "Santorini" },
-    { "slug": "mykonos", "name": "Mykonos" },
-    { "slug": "crete", "name": "Crete" },
-    { "slug": "rhodes", "name": "Rhodes" },
-    { "slug": "corfu", "name": "Corfu" },
-    { "slug": "milos", "name": "Milos" },
-    { "slug": "naxos", "name": "Naxos" },
-    { "slug": "paros", "name": "Paros" },
-    { "slug": "zakynthos", "name": "Zakynthos" },
-    { "slug": "kefalonia", "name": "Kefalonia" },
-    { "slug": "thessaloniki", "name": "Thessaloniki" },
-    { "slug": "delphi", "name": "Delphi" },
-    { "slug": "meteora", "name": "Meteora" }
+    {
+      "slug": "athens",
+      "name": "Athens"
+    },
+    {
+      "slug": "santorini",
+      "name": "Santorini"
+    },
+    {
+      "slug": "mykonos",
+      "name": "Mykonos"
+    },
+    {
+      "slug": "crete",
+      "name": "Crete"
+    },
+    {
+      "slug": "rhodes",
+      "name": "Rhodes"
+    },
+    {
+      "slug": "corfu",
+      "name": "Corfu"
+    },
+    {
+      "slug": "milos",
+      "name": "Milos"
+    },
+    {
+      "slug": "naxos",
+      "name": "Naxos"
+    },
+    {
+      "slug": "paros",
+      "name": "Paros"
+    },
+    {
+      "slug": "zakynthos",
+      "name": "Zakynthos"
+    },
+    {
+      "slug": "kefalonia",
+      "name": "Kefalonia"
+    },
+    {
+      "slug": "thessaloniki",
+      "name": "Thessaloniki"
+    },
+    {
+      "slug": "delphi",
+      "name": "Delphi"
+    },
+    {
+      "slug": "meteora",
+      "name": "Meteora"
+    }
   ],
-  "nodes": []
+  "nodes": [
+    {
+      "slug": "meteora-day-trip-from-athens",
+      "title": "Meteora Day Trip from Athens",
+      "destination": "meteora"
+    }
+  ]
 }
