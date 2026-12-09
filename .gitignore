@@ -1,0 +1,35 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+
+# environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# cloudflare
+.wrangler/
+.dev.vars
+
+# drafts
+drafts/
+
+# local tooling
+.DS_Store
+.claude/
+
+# SERP pull logs
+tools/serp/*.log
+
+# local build data
+briefs/
+scratch/
+
+# the partner id is public (it is in every widget); the production build needs it on Cloudflare
+!.env.production

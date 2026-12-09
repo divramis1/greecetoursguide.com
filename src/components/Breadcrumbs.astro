@@ -1,0 +1,27 @@
+---
+// Visible breadcrumb trail + BreadcrumbList JSON-LD. Home > (area page) > this page. Never on the homepage.
+// Kept in a <nav> outside <article>: the density, widget and link gates read only the article text.
+import type { Crumb } from '../lib/tours';
+interface Props { items: Crumb[]; schema?: boolean }
+const { items, schema = true } = Astro.props;
+const abs = (href: string) => new URL(href, Astro.site).href;
+const last = items.length - 1;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.label,
+    item: c.href ? abs(c.href) : new URL(Astro.url.pathname, Astro.site).href,
+  })),
+};
+---
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    {items.map((c, i) => (
+      <li>{i === last ? <span aria-current="page">{c.label}</span> : <a href={c.href}>{c.label}</a>}</li>
+    ))}
+  </ol>
+</nav>
+{schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(ld)} />}

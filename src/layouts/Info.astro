@@ -1,0 +1,15 @@
+---
+import Base from './Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+interface Props { title: string; seoTitle?: string; description: string }
+const { title, seoTitle, description } = Astro.props;
+---
+<Base title={seoTitle ?? title} description={description}>
+  <main class="prose info">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: title }]} />
+    <article>
+      <h1>{title}</h1>
+      <slot />
+    </article>
+  </main>
+</Base>

@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+<Base title="Page not found" description="The page you asked for does not exist." noindex={true}>
+  <main class="prose">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Page not found' }]} schema={false} />
+    <h1>Page not found</h1>
+    <p><a href="/">Go to Greece Tours</a></p>
+  </main>
+</Base>

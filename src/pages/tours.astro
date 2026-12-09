@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import GigCards from '../components/GigCards.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { toursByDestination } from '../lib/tours';
+const areas = (await toursByDestination()).filter((d) => d.tours.length > 0);
+const total = areas.reduce((n, d) => n + d.tours.length, 0);
+---
+<Base title="All Tours by Area | Greece Tours Guide" description={`Every tour guide on Greece Tours Guide on one page: ${total} day trips, boat days, shows and tickets, grouped by area with live dates.`}>
+  <main class="prose">
+    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'All Tours by Area' }]} />
+    <article>
+      <h1>All Tours by Area</h1>
+      <p>Every tour guide on this website is on this page, grouped by area. Each card opens the guide for that outing, with live dates from GetYourGuide.</p>
+      <p>Start with the area where you sleep, because pickup points and road times decide what fits in one day. The area heading above a group opens the page for that area.</p>
+      <p>Our <a href="/">Greece Tours</a> page compares routes, seasons and trip lengths across the country.</p>
+      {areas.map((d) => (
+        <section class="gig-area">
+          <h2 id={d.slug}>{d.hub ? <a href={d.hub}>{d.name} tours</a> : `${d.name} tours`}</h2>
+          <GigCards tours={d.tours.map((t) => ({ ...t, area: d.name }))} />
+        </section>
+      ))}
+    </article>
+  </main>
+</Base>

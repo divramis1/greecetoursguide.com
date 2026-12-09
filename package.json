@@ -1,0 +1,24 @@
+{
+  "name": "greecetoursguide-com",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build --force && node tools/check-density.mjs && node tools/check-home-link.mjs && node tools/check-internal-links.mjs && node tools/check-breadcrumbs.mjs",
+    "preview": "astro preview",
+    "astro": "astro",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.9",
+    "@astrojs/sitemap": "^3.7.5",
+    "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "wrangler": "^4.165.0"
+  }
+}

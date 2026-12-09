@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Info from '../layouts/Info.astro';
+import { infoPages } from '../lib/site';
+const all = (await getCollection('pages')).filter((p) => !p.data.draft && p.id !== 'index').sort((a, b) => a.data.title.localeCompare(b.data.title));
+const areas = all.filter((p) => p.data.role === 'hub');
+const guides = all.filter((p) => p.data.role !== 'hub');
+---
+<Info title="Site Map" seoTitle="Site Map | Greece Tours Guide" description="All pages of Greece Tours Guide in one list: the homepage, each tour guide as it is published and the information pages.">
+  <p>Every page of this website about <a href="/">Greece Tours</a> is linked below, so you can jump straight to the one you need.</p>
+
+  <h2>Where do you start?</h2>
+  <ul>
+    <li><a href="/">Greece Tours (homepage)</a></li>
+    <li><a href="/tours/">All tours by area</a></li>
+  </ul>
+
+  {areas.length > 0 && (
+    <>
+      <h2>Which areas have their own tour page?</h2>
+      <ul>{areas.map((g) => <li><a href={`/${g.id}/`}>{g.data.title}</a></li>)}</ul>
+    </>
+  )}
+
+  {guides.length > 0 && (
+    <>
+      <h2>Which tour guides are published?</h2>
+      <ul>{guides.map((g) => <li><a href={`/${g.id}/`}>{g.data.title}</a></li>)}</ul>
+    </>
+  )}
+
+  <h2>Which pages give information about the site?</h2>
+  <ul>
+    {infoPages.map((p) => <li><a href={p.href}>{p.label}</a></li>)}
+  </ul>
+</Info>

@@ -1,0 +1,24 @@
+---
+import Info from '../layouts/Info.astro';
+import { contact } from '../lib/site';
+---
+<Info title="Contact Us" seoTitle="Contact Us | Greece Tours Guide" description="Reach Greece Tours Guide on WhatsApp or by phone to ask about a destination, suggest a correction or report a broken link.">
+  <p>Do you have a question about <a href="/">Greece Tours</a> described on this website? Pick WhatsApp or phone below, and your message goes straight to {contact.person}.</p>
+
+  <ul class="cards">
+    <li><strong>WhatsApp</strong><a href={`https://wa.me/${contact.whatsapp}`} target="_blank" rel="noopener">Message {contact.person}</a></li>
+    <li><strong>Phone</strong><a href={`tel:+${contact.whatsapp}`}>{contact.person} {contact.phone}</a></li>
+    {contact.email && <li><strong>Email</strong><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}
+  </ul>
+
+  <h2>What can you ask here?</h2>
+  <p>Ask about a place, a type of tour or something on a page that looks out of date. Include the page address when you report a mistake, so it can be found and fixed quickly.</p>
+  <p>Do you already hold a booking? Contact GetYourGuide or the operator on your voucher. They can change a date, update a pickup point or handle a refund, and this website cannot.</p>
+</Info>
+
+<style>
+  .cards { list-style:none; padding:0; margin:1.4rem 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+  .cards li { margin:0; padding:16px 18px; border:1px solid var(--line); border-radius:12px; background:var(--soft); }
+  .cards strong { display:block; color:var(--deep); margin-bottom:.2rem; }
+  .cards a { overflow-wrap:anywhere; }
+</style>

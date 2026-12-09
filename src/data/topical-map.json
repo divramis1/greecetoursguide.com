@@ -1,0 +1,26 @@
+{
+  "centralEntity": "Greece tours",
+  "sourceContext": "GetYourGuide affiliate: tours and activities in Greece, the top 100 gigs by income",
+  "centralSearchIntent": "book Greece tours",
+  "root": {
+    "slug": "",
+    "title": "Greece Tours"
+  },
+  "destinations": [
+    { "slug": "athens", "name": "Athens" },
+    { "slug": "santorini", "name": "Santorini" },
+    { "slug": "mykonos", "name": "Mykonos" },
+    { "slug": "crete", "name": "Crete" },
+    { "slug": "rhodes", "name": "Rhodes" },
+    { "slug": "corfu", "name": "Corfu" },
+    { "slug": "milos", "name": "Milos" },
+    { "slug": "naxos", "name": "Naxos" },
+    { "slug": "paros", "name": "Paros" },
+    { "slug": "zakynthos", "name": "Zakynthos" },
+    { "slug": "kefalonia", "name": "Kefalonia" },
+    { "slug": "thessaloniki", "name": "Thessaloniki" },
+    { "slug": "delphi", "name": "Delphi" },
+    { "slug": "meteora", "name": "Meteora" }
+  ],
+  "nodes": []
+}

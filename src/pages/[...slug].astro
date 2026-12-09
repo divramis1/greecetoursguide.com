@@ -1,0 +1,59 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import GigCards from '../components/GigCards.astro';
+import { places, menu, anchorFor } from '../lib/site';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { toursOfHub, crumbsOf } from '../lib/tours';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('pages')).filter((p) => !p.data.draft);
+  return all.map((entry) => ({ params: { slug: entry.id === 'index' ? undefined : entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+const isHome = entry.id === 'index';
+const h = entry.data.hero;
+const cards = entry.data.role === 'hub' ? await toursOfHub(entry) : [];
+const crumbs = isHome ? [] : await crumbsOf(entry);
+const nav = isHome
+  ? [{ label: 'Tours', href: '/tours/' }, ...menu.map((m) => ({ label: m.label, href: anchorFor(headings, m.match) }))]
+  : [{ label: 'Greece Tours', href: '/' }];
+---
+<Base title={entry.data.seoTitle ?? entry.data.title} description={entry.data.description} ogImage={h?.src} nav={nav} cta={true}>
+  {isHome ? (
+    <>
+      <section class="hero">
+        {h && <img src={h.src} alt={h.alt} width={h.width} height={h.height} fetchpriority="high" decoding="async" />}
+        <div class="over"><div class="wrap">
+          <h1>{entry.data.title}</h1>
+          <p>{entry.data.description}</p>
+          <a class="btn" href="#book">See tours and dates</a>
+        </div></div>
+      </section>
+      <section class="dests" id="destinations"><div class="wrap">
+        <h2>Where do you want to go on Greece tours?</h2>
+        <div class="tiles">
+          {places.map((p) => (
+            <a class="tile" href={`/${p.hub}/`}>
+              <img src={p.img} alt={`${p.name}, one of the places on Greece tours`} width="480" height="320" loading="lazy" decoding="async" />
+              <span><strong>{p.name}</strong>{p.note}</span>
+            </a>
+          ))}
+        </div>
+      </div></section>
+      <main class="prose"><article><Content /></article></main>
+    </>
+  ) : (
+    <main class="prose">
+      <Breadcrumbs items={crumbs} />
+      <article>
+        <h1>{entry.data.title}</h1>
+        {cards.length > 0 && <GigCards tours={cards} of={entry.data.keyword} />}
+        {h && <img class="page-hero" src={h.src} alt={h.alt} width={h.width} height={h.height} fetchpriority="high" decoding="async" />}
+        <Content />
+      </article>
+    </main>
+  )}
+</Base>

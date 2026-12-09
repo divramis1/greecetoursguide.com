@@ -1,0 +1,15 @@
+---
+// Tour cards laid out like GetYourGuide gigs: picture, title, one line under it. Used on /tours/ and the area pages.
+// of = the area page's keyword, added to each picture description
+interface Props { tours: { href: string; title: string; img?: string; area?: string }[]; of?: string }
+const { tours, of } = Astro.props;
+---
+<div class="gigs">
+  {tours.map((t) => (
+    <a class="gig" href={t.href}>
+      <img src={t.img} alt={of ? `${t.title}, one of the ${of}` : t.title} width="1100" height="578" loading="lazy" decoding="async" />
+      <strong>{t.title}</strong>
+      <span>{t.area ? `${t.area} · ` : ''}Guide and live dates</span>
+    </a>
+  ))}
+</div>
