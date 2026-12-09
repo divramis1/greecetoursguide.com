@@ -17,8 +17,8 @@ export function anchorFor(headings: { depth: number; slug: string; text: string 
   return h ? `#${h.slug}` : '#destinations';
 }
 
-/** Contact line shown in the top bar and on the Contact page (same values, one place). Empty email = no email line anywhere. */
-export const contact = { whatsapp: '306972364387', phone: '+30 697 236 4387', person: 'Yannis', email: '' };
+/** Contact page: email only (no header bar, no phone, no WhatsApp). Empty = the "Write to us at" line is not shown. */
+export const contact = { email: '' };
 
 /** Footer tour list: only these links appear in the footer (/tours/, area pages and the Site Map list every page). Empty until ordered. */
 export const footerFrozen = new Set<string>([]);
