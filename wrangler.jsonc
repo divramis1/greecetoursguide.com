@@ -10,11 +10,10 @@
     "not_found_handling": "404-page",
     "run_worker_first": true
   },
-  // The zone greecetoursguide.com is not on this Cloudflare account yet, so no domain routes: the Worker runs on its workers.dev address.
-  // After the zone is added and the nameservers are switched, add:
-  //   "routes": [
-  //     { "pattern": "greecetoursguide.com", "custom_domain": true },
-  //     { "pattern": "www.greecetoursguide.com", "custom_domain": true }
-  //   ],
+  // Custom domains: Cloudflare creates the DNS records (zone greecetoursguide.com is on this account).
+  "routes": [
+    { "pattern": "greecetoursguide.com", "custom_domain": true },
+    { "pattern": "www.greecetoursguide.com", "custom_domain": true }
+  ],
   "observability": { "enabled": true }
 }
