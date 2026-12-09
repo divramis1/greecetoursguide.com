@@ -18,7 +18,7 @@ export function anchorFor(headings: { depth: number; slug: string; text: string 
 }
 
 /** Contact page: email only (no header bar, no phone, no WhatsApp). Empty = the "Write to us at" line is not shown. */
-export const contact = { email: '' };
+export const contact = { email: 'info@greecetoursguide.com' };
 
 /** Footer tour list: only these links appear in the footer (/tours/, area pages and the Site Map list every page). Empty until ordered. */
 export const footerFrozen = new Set<string>([]);
